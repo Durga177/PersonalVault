@@ -1,4 +1,4 @@
-const BASE = (import.meta.env.VITE_API_BASE || '') + '/api';
+const BASE = (import.meta.env.VITE_API_BASE || 'https://personalvault-owgd.onrender.com') + '/api';
 
 export class ApiError extends Error {
   constructor(message, status, data) {
